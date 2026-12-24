@@ -57,3 +57,11 @@ Requires a JDK 21 with `javac` on `JAVA_HOME`.
 ```sh
 ./gradlew build
 ```
+
+## CurseForge and Nexus Mods
+
+GitHub releases are the original; other sites only get the same jar. A workflow for each site can send a new
+release there by itself. Both are off (`curseforge_publishing` and `nexus_publishing` in
+`distribution.properties`) until the steps in [docs/publishing-setup.md](docs/publishing-setup.md) are done. More:
+[CurseForge](docs/curseforge-publishing.md), [Nexus Mods by hand](docs/nexus-release-checklist.md).
+Its CurseForge project is submitted but not approved yet, and no Nexus page is recorded here yet.
